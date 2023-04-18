@@ -15,9 +15,9 @@ You simply unzip the zip/tar file into the directory where you want JMeter to be
 
 
 # Automation in IATI
-Selenium with Java language is used for automation. The around 5 elements were automated with the completion of flow. The migration of organization from AidStream to IATI 
+Selenium with Java language is used for automation. The around 5 elements were automated with the completion of flow. The migration of the organization from AidStream to IATI was automated for testing.
 
-Setup and installation for selenium
+**Setup and installation for selenium**
 
 Step 1: Download and the [Intellij](https://www.jetbrains.com/idea/download/#section=windows) or you can also download any editor.
 
