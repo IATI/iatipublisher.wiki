@@ -14,3 +14,9 @@ You simply unzip the zip/tar file into the directory where you want JMeter to be
 
 
 
+# Automation in IATI
+Selenium with Java language is used for automation. The around 5 elements were automated with the completion of flow. 
+
+Setup and installation for 
+
+
