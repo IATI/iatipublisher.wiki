@@ -1,1 +1,1 @@
-Welcome to the iatipublisher wiki!
+Home page
