@@ -1,21 +1,14 @@
 # Load Testing Using Jmeter
 
 **Overview**
+A load test is a type of performance test that checks how systems function under a heavy number of concurrent virtual users performing transactions over a certain period of time
 
-This test measures how systems handle heavy load volumes.
+** Prerequisite**
 
-**Setup and Installation for Jmeter**
+Java :java version 8
+Jmeter: Apache JMeter 5.5  
 
-Step 1: Install Java
-
-Step 2: Download Jmeter
-You can download it [here](https://jmeter.apache.org/download_jmeter.cgi). Download the latest version.
-
-Step 3: Installation
-You simply unzip the zip/tar file into the directory where you want JMeter to be installed. Switch to the bin folder and enter the command: 
-  ./jmeter
-
-Different Scenarios in Jmeter
+**Different Scenarios in Jmeter**
 * Get Request: https://publisher.iatistandard.org
 * Post Login Request: https://publisher.iatistandard.org/login
 * Get Activity Request: https://publisher.iatistandard.org/activities
