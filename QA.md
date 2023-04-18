@@ -21,7 +21,7 @@ A load test is a type of performance test that checks how systems function under
 * Post User Request: https://publisher.iatistandard.org/activity/user
 * Get Download Request: https://publisher.iatistandard.org/activity/activities/download-csv?activities=all
 
-For a more detailed report view [here](https://drive.google.com/drive/folders/1FsqUE0WRuSUzlOgVgMn3XQNrE7hCAjjE)
+For a more detailed report click [here](https://drive.google.com/drive/folders/1FsqUE0WRuSUzlOgVgMn3XQNrE7hCAjjE)
 # Automation in IATI
 Selenium with Java language is used for automation. The around 5 elements were automated with the completion of flow. The migration of the organization from AidStream to IATI was automated for testing.
 
