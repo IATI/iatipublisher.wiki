@@ -15,8 +15,24 @@ You simply unzip the zip/tar file into the directory where you want JMeter to be
 
 
 # Automation in IATI
-Selenium with Java language is used for automation. The around 5 elements were automated with the completion of flow. 
+Selenium with Java language is used for automation. The around 5 elements were automated with the completion of flow. The migration of organization from AidStream to IATI 
 
-Setup and installation for 
+Setup and installation for selenium
+
+Step 1: Download and the [Intellij](https://www.jetbrains.com/idea/download/#section=windows) or you can also download any editor.
+
+Step 2: Install Java (minimum:1.5 version)
+
+Step 3: Add and setup the [WebDriver Manager](https://github.com/bonigarcia/webdrivermanager/) or can download WebDriver according to your browser too.
+
+Step 4: Add the require maven dependencies in pom.xml file.
+* [Selenium](https://mvnrepository.com/artifact/org.seleniumhq.selenium/selenium-java)
+* [TestNG](https://mvnrepository.com/artifact/org.testng/testng)
+* [JavaFaker](https://mvnrepository.com/artifact/com.github.javafaker/javafaker)
+
+
+
+
+
 
 
