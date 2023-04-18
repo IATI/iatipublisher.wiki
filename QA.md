@@ -38,7 +38,7 @@ Step 4: Add the require maven dependencies in pom.xml file.
 * [JavaFaker](https://mvnrepository.com/artifact/com.github.javafaker/javafaker)
 
 
-
+Step 5: Once setup is ready then clone the script for [automation](https://github.com/SauravSilwal10/IATI_Automation)
 
 
 
