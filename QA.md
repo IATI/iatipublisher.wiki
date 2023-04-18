@@ -23,6 +23,7 @@ Different Scenarios in Jmeter
 * Post User Request: https://publisher.iatistandard.org/activity/user
 * Get Download Request: https://publisher.iatistandard.org/activity/activities/download-csv?activities=all
 
+
 # Automation in IATI
 Selenium with Java language is used for automation. The around 5 elements were automated with the completion of flow. The migration of the organization from AidStream to IATI was automated for testing.
 
