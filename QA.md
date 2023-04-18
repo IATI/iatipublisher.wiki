@@ -5,7 +5,7 @@ Step Up and Installation for Jmeter
 
 Step 1: Install Java
 
-Step 2 : Download Jmeter
+Step 2: Download Jmeter
 You can download it [here](https://jmeter.apache.org/download_jmeter.cgi). Download the latest version.
 
 Step 3: Installation
