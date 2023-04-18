@@ -5,9 +5,9 @@ A load test is a type of performance test that checks how systems function under
 
 **Prerequisite**
 
-Java :java version 8
+* Java: Java version 8
 
-Jmeter: Apache JMeter 5.5  
+* Jmeter: Apache JMeter 5.5  
 
 **Different Scenarios in Jmeter**
 * Get Request: https://publisher.iatistandard.org
