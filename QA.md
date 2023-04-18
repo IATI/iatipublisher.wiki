@@ -2,7 +2,7 @@
 
 **Overview**
 
-A load test is a type of performance test that checks how systems function under a heavy number of concurrent virtual users performing transactions over a certain period of time.
+The purpose of load testing is to determine the maximum capacity of the system and identify potential bottlenecks or performance issues under heavy load.Heavy loads means to check the large number of concurrent virtual users performing different request that might be GET or POST. 
 
 **Prerequisite**
 
