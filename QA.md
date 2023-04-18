@@ -16,7 +16,7 @@ A load test is a type of performance test that checks how systems function under
 * Get Activity Request: https://publisher.iatistandard.org/activities
 * Post Activity Request: https://publisher.iatistandard.org/activity
 * Check for Activity Publish Request: https://publisher.iatistandard.org/activities/checks-for-activity-publish
-* Publish Activity Request: https://publisher.iatistandard.org/activity/${__Random(2202,2280,random)}/publish
+* Publish Activity Request: https://publisher.iatistandard.org/activity/activitynumber/publish
 * Get User Request:  https://publisher.iatistandard.org/activity/users/page/1
 * Post User Request: https://publisher.iatistandard.org/activity/user
 * Get Download Request: https://publisher.iatistandard.org/activity/activities/download-csv?activities=all
