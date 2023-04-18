@@ -1,7 +1,7 @@
-**Load Testing Using Jmeter**
+# Load Testing Using Jmeter
 
 
-Step Up and Installation for Jmeter
+**Setup and Installation for Jmeter**
 
 Step 1: Install Java
 
