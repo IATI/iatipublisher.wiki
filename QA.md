@@ -1,6 +1,6 @@
 # Load Testing Using Jmeter
 
-**Overview **
+**Overview**
 This test measures how systems handle heavy load volumes.
 
 **Setup and Installation for Jmeter**
